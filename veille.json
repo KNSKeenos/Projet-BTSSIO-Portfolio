@@ -1,6 +1,12 @@
 {
     "IT-Connect": [
         {
+            "titre": "Azure API Management : une faille exploitée a exposé des secrets, Have I Been Pwned est concerné !",
+            "lien": "https://www.it-connect.fr/azure-api-management-classic-faille-secrets-hibp/",
+            "date": "29/11/2026",
+            "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400"
+        },
+        {
             "titre": "VMware ESXi et Proxmox VE : des ransomwares déployés avec des identifiants mal protégés",
             "lien": "https://www.it-connect.fr/blacknevas-ransomware-vmware-esxi-vcenter/",
             "date": "27/11/2026",
@@ -51,12 +57,6 @@
         {
             "titre": "Black Friday TerraMaster : jusqu’à 30 % de remise sur les NAS et boîtiers de stockage sur Amazon",
             "lien": "https://www.it-connect.fr/bon-plan-terramaster-black-friday-2026/",
-            "date": "26/11/2026",
-            "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400"
-        },
-        {
-            "titre": "AdGuard Home passe en version 1.0 : découvrez la nouvelle interface !",
-            "lien": "https://www.it-connect.fr/adguard-home-1-0-nouvelle-interface-dns-cloudflare/",
             "date": "26/11/2026",
             "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400"
         }
@@ -125,6 +125,12 @@
     ],
     "Korben": [
         {
+            "titre": "Petite histoire du Cambodge",
+            "lien": "https://korben.info/cambodge-histoire-protectorat-khmers-rouges.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+            "date": "28/11/2026",
+            "image": "https://korben.info/cambodge-histoire-protectorat-khmers-rouges/cambodge-histoire-protectorat-khmers-rouges-1.jpg"
+        },
+        {
             "titre": "usb-rea - Pour faire du reverse engineering d'appareils USB en quelques clics",
             "lien": "https://korben.info/usb-rea-pilote-linux-gadget-usb.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
             "date": "28/11/2026",
@@ -177,12 +183,6 @@
             "lien": "https://korben.info/xl-office-atari-xl-xe.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
             "date": "27/11/2026",
             "image": "https://korben.info/xl-office-atari-xl-xe/xl-office-atari-xl-xe-1.png"
-        },
-        {
-            "titre": "Musique IA - Tidal passe du tag à la poubelle",
-            "lien": "https://korben.info/tidal-supprime-musique-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-            "date": "27/11/2026",
-            "image": "https://korben.info/tidal-supprime-musique-ia/tidal-supprime-musique-ia-1.jpg"
         }
     ],
     "CERT-FR": [
@@ -249,6 +249,36 @@
     ],
     "ZDNET": [
         {
+            "titre": "Comment supprimer complètement l'IA Copilot de Windows 11 en 6 étapes",
+            "lien": "https://www.zdnet.fr/pratique/comment-supprimer-completement-lia-copilot-de-windows-11-en-6-etapes-508789.htm#xtor=RSS-1",
+            "date": "29/11/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/11/copilot-ai_une.jpg"
+        },
+        {
+            "titre": "Nous avons testé 8 paires d'écouteurs dans notre laboratoire, voici le meilleur côté réduction active du bruit (ANC)",
+            "lien": "https://www.zdnet.fr/guide-achat/nous-avons-teste-8-paires-decouteurs-dans-notre-laboratoire-voici-le-meilleur-cote-reduction-active-du-bruit-anc-508838.htm#xtor=RSS-1",
+            "date": "29/11/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/08/462e9778-airpods-pro-3__1200_1200.jpg"
+        },
+        {
+            "titre": "Test de l'Apple iMac M6 : votre meilleur tout-en-un Apple, à condition de choisir les options supérieures",
+            "lien": "https://www.zdnet.fr/guide-achat/test-de-limac-m6-dapple-le-meilleur-choix-parmi-les-ordinateurs-tout-en-un-dapple-508780.htm#xtor=RSS-1",
+            "date": "29/11/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/11/imac-m6_une.jpg"
+        },
+        {
+            "titre": "Test CMF Speaker M de Nothing : une enceinte Bluetooth à 99 € qui surpasse Bose et Sony",
+            "lien": "https://www.zdnet.fr/actualites/test-cmf-speaker-m-de-nothing-une-enceinte-bluetooth-a-99-e-qui-surpasse-bose-et-sony-508850.htm#xtor=RSS-1",
+            "date": "28/11/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/11/cmfm-1.webp"
+        },
+        {
+            "titre": "Antivirus TPE : quelle offre choisir ?",
+            "lien": "https://www.zdnet.fr/guide-achat/antivirus-tpe-quelle-offre-choisir-508270.htm#xtor=RSS-1",
+            "date": "28/11/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/11/comparatif-antivirus-pour-entreprises-en-securite-1.png"
+        },
+        {
             "titre": "GTA VI : les 5 réglages TV qui subliment Vice City",
             "lien": "https://www.zdnet.fr/guide-achat/5-reglages-video-a-modifier-dans-gta-vi-pour-que-le-jeu-soit-vraiment-eclatant-et-nettement-meilleur-dun-seul-coup-508681.htm#xtor=RSS-1",
             "date": "28/11/2026",
@@ -277,36 +307,6 @@
             "lien": "https://www.zdnet.fr/guide-achat/test-de-lipad-mini-2026-lecran-oled-est-grand-mais-cest-une-autre-fonctionnalite-qui-ma-convaincu-508670.htm#xtor=RSS-1",
             "date": "28/11/2026",
             "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/11/ipad-mini-2026.jpg"
-        },
-        {
-            "titre": "Test Pebble Index 01 : une bague pour prendre des notes à l’aide d’IA",
-            "lien": "https://www.zdnet.fr/guide-achat/test-pebble-index-01-une-bague-pour-prendre-des-notes-a-laide-dia-508766.htm#xtor=RSS-1",
-            "date": "27/11/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/11/pebble-index-01-test-scaled.jpeg"
-        },
-        {
-            "titre": "Europe : les Gafam ont payé moins de 1% de leurs amendes",
-            "lien": "https://www.zdnet.fr/blogs/l-esprit-libre/europe-les-gafam-ont-paye-moins-de-1-de-leurs-amendes-508858.htm#xtor=RSS-1",
-            "date": "27/11/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/11/affiches-gafam_lqdn_wmc.jpg"
-        },
-        {
-            "titre": "Comment réduire la consommation de votre électroménager (sans tout changer) ?",
-            "lien": "https://www.zdnet.fr/publicite/comment-reduire-la-consommation-de-votre-electromenager-sans-tout-changer-508830.htm#xtor=RSS-1",
-            "date": "27/11/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/11/fnac-samsung.jpg"
-        },
-        {
-            "titre": "Linux pratique : essayez cette distribution légère KaOS Linux 2026.11",
-            "lien": "https://www.zdnet.fr/pratique/linux-pratique-essayez-cette-distribution-legere-kaos-linux-2026-11-508763.htm#xtor=RSS-1",
-            "date": "27/11/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/11/kaos-linux-2026-11-distribution-pratique.jpg"
-        },
-        {
-            "titre": "Gmail perso, budget sous 1 000 €, les petites mairies particulièrement vulnérables aux cyberattaques",
-            "lien": "https://www.zdnet.fr/actualites/gmail-perso-budget-sous-1-000-e-les-petites-mairies-particulierement-vulnerables-aux-cyberattaques-508823.htm#xtor=RSS-1",
-            "date": "27/11/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2024/02/gettyimages-1357884933.jpg"
         }
     ],
     "Blog Officiel Zabbix": [
@@ -373,67 +373,79 @@
     ],
     "CVE Feed": [
         {
-            "titre": "CVE-2026-138005 - TRENDnet TEW-751DR UPnP Event gena.php GENA_notify_init os command injection",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-138005",
+            "titre": "CVE-2026-138346 - Y Soft SAFEQ Cloud PC Client Unauthorized File Access Vulnerability",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-138346",
+            "date": "29/11/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "CVE-2026-138201 - D-Link DIR-629 NTP Time Service DEVICE.TIME.php os command injection",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-138201",
+            "date": "29/11/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "CVE-2026-138199 - D-Link DIR-629 DHCP Server dhcpserver.php dhcps4start os command injection",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-138199",
+            "date": "29/11/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "CVE-2026-138165 - D-Link R15 Upload nodered os command injection",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-138165",
+            "date": "29/11/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "CVE-2026-138102 - D-Link DIR-620S Diagnostic anweb os command injection",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-138102",
+            "date": "29/11/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "CVE-2026-138091 - Tenda AC10U Web UI telnet TendaTelnet missing authentication",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-138091",
             "date": "28/11/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-138163 - Gammu before 1.45.2 Heap Buffer Overflow via ReadWAPSettingsEntry()",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-138163",
+            "titre": "CVE-2026-138090 - Tenda AC10U ATE Service httpd ate_ifconfig_set os command injection",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-138090",
             "date": "28/11/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-138161 - Gammu before 1.45.2 Buffer Overflow via LoadBackup() MD5 Checksum",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-138161",
+            "titre": "CVE-2026-138082 - Tenda AC10U ATE Service httpd ate_ifconfig_set os command injection",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-138082",
             "date": "28/11/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-138160 - Gammu before 1.45.2 Stack-Based Buffer Overflow via ReadBackupTextLen()",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-138160",
+            "titre": "CVE-2026-138294 - GPAC before 26.07.0 Path Traversal via httpout Server Filter",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-138294",
             "date": "28/11/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-138154 - POSTAL 2 before build 26810491 Workshop Mod Sandbox Escape Code Execution via ConsoleCommand",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-138154",
+            "titre": "CVE-2026-138293 - emailjs 3.2.0 before 5.0.4 Recipient Injection via addressparser Tokenizer",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-138293",
             "date": "28/11/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "CVE-2026-138151 - bgpq4 before 1.17 Heap Buffer Overflow via IRRd A<len> Reply Handling",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-138151",
-            "date": "28/11/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "CVE-2026-138119 - Kestra before 1.3.36 Reflected XSS via Executions Page Sort Parameter",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-138119",
-            "date": "28/11/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "CVE-2026-138118 - HyperSpy 1.4.0 before 2.6.0 Insecure Deserialization RCE via Stored Model Restoration",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-138118",
-            "date": "28/11/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "CVE-2026-138117 - HyperSpy before 2.6.0 Code Execution via sympy.sympify() in HSPY/ZSPY Files",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-138117",
-            "date": "28/11/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "CVE-2026-138004 - TRENDnet TEW-751DR/TEW-733GR UPnP Igd Control Endpoint soap.cgi soapcgi_main os command injection",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-138004",
-            "date": "27/11/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         }
     ],
     "Bleeping": [
+        {
+            "titre": "College Board confirms data breach after unauthorized password changes",
+            "lien": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+            "date": "28/11/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+            "lien": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+            "date": "28/11/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
         {
             "titre": "pCloud confirms password manager hack after suspicious login alerts",
             "lien": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
@@ -479,18 +491,6 @@
         {
             "titre": "Drupal warns of new site takeover flaw exploited in attacks",
             "lien": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-            "date": "27/11/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "SAP confirms security incident after suspicious GitHub activity",
-            "lien": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-            "date": "27/11/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-            "lien": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
             "date": "27/11/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         }
@@ -639,6 +639,12 @@
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
+            "titre": "Orange : la coentreprise de datacenters avec Morrison critiquée au nom de la souveraineté",
+            "lien": "https://www.channelnews.fr/orange-la-coentreprise-de-datacenters-avec-morrison-critiquee-au-nom-de-la-souverainete-160385",
+            "date": "27/11/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
             "titre": "« Pour nous, la souveraineté, c’est vraiment pour tout le monde »",
             "lien": "https://www.channelnews.fr/pour-nous-la-souverainete-cest-vraiment-pour-tout-le-monde-160315",
             "date": "27/11/2026",
@@ -671,12 +677,6 @@
         {
             "titre": "Après Sopra Steria, Scaleway noue un partenariat stratégique avec Atos",
             "lien": "https://www.channelnews.fr/apres-sopra-steria-scaleway-noue-un-partenariat-strategique-avec-atos-160357",
-            "date": "26/11/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Véronique Torner rejoint le conseil d’administration d’Econocom",
-            "lien": "https://www.channelnews.fr/veronique-torner-rejoint-le-conseil-dadministration-deconocom-160360",
             "date": "26/11/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         }
