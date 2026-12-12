@@ -125,6 +125,36 @@
     ],
     "Korben": [
         {
+            "titre": "Faille Ledger - Certains comptes Taproot doivent déménager",
+            "lien": "https://korben.info/ledger-faille-signature-applis-crypto.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+            "date": "12/12/2026",
+            "image": "https://korben.info/ledger-faille-signature-applis-crypto/ledger-faille-signature-applis-crypto-1.png"
+        },
+        {
+            "titre": "Reticulating Splines - Rejouer à SimCity 2000 sans le jeu",
+            "lien": "https://korben.info/reticulating-splines-simcity-2000.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+            "date": "12/12/2026",
+            "image": "https://korben.info/reticulating-splines-simcity-2000/reticulating-splines-simcity-2000-1.jpg"
+        },
+        {
+            "titre": "Neuromancer - Le roman culte des hackers enfin adapté en série",
+            "lien": "https://korben.info/neuromancer-serie-apple-tv.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+            "date": "12/12/2026",
+            "image": "https://korben.info/neuromancer-serie-apple-tv/neuromancer-serie-apple-tv-1.jpg"
+        },
+        {
+            "titre": "Olo - Le bureau BeOS revient sous Linux, en Rust",
+            "lien": "https://korben.info/olo-bureau-linux-beos-rust.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+            "date": "12/12/2026",
+            "image": "https://korben.info/olo-bureau-linux-beos-rust/olo-bureau-linux-beos-rust-1.png"
+        },
+        {
+            "titre": "Fuite Ryanair - Méfiez-vous des faux mails de réservation",
+            "lien": "https://korben.info/ryanair-fuite-donnees-apexx.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+            "date": "12/12/2026",
+            "image": "https://korben.info/ryanair-fuite-donnees-apexx/ryanair-fuite-donnees-apexx-1.jpg"
+        },
+        {
             "titre": "Piratage de GitHub - On connaît enfin les détails",
             "lien": "https://korben.info/github-incident-mai-depots-internes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
             "date": "11/12/2026",
@@ -153,36 +183,6 @@
             "lien": "https://korben.info/sankaigo-downhill-ski-navigateur.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
             "date": "11/12/2026",
             "image": "https://korben.info/sankaigo-downhill-ski-navigateur/sankaigo-downhill-ski-navigateur-1.png"
-        },
-        {
-            "titre": "HC - Vos vieilles piles HyperCard à nouveau fonctionnelles",
-            "lien": "https://korben.info/hc-hypercard-mac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-            "date": "11/12/2026",
-            "image": "https://korben.info/hc-hypercard-mac/hc-hypercard-mac-1.png"
-        },
-        {
-            "titre": "Earth 64 - Votre quartier en niveau Mario 64, gore compris",
-            "lien": "https://korben.info/earth-64-lieux-reels-mario-64.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-            "date": "11/12/2026",
-            "image": "https://korben.info/earth-64-lieux-reels-mario-64/earth-64-lieux-reels-mario-64-1.jpg"
-        },
-        {
-            "titre": "Korben News Tab - Ne ratez plus jamais un seul de mes articles",
-            "lien": "https://korben.info/extension-firefox-actualites-korben-nouvel-onglet.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-            "date": "10/12/2026",
-            "image": "https://korben.info/extension-firefox-actualites-korben-nouvel-onglet/extension-firefox-actualites-korben-nouvel-onglet-1.jpg"
-        },
-        {
-            "titre": "Le foot pirate prive les Belges du DNS 1.1.1.1",
-            "lien": "https://korben.info/cloudflare-1111-belgique.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-            "date": "10/12/2026",
-            "image": "https://korben.info/cloudflare-1111-belgique/cloudflare-1111-belgique-1.png"
-        },
-        {
-            "titre": "Trojan Simulator - Pour revivre les heures de gloire de SubSeven, BackOrifice et NetBus",
-            "lien": "https://korben.info/trojan-simulator-subseven-netbus-navigateur.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-            "date": "10/12/2026",
-            "image": "https://korben.info/trojan-simulator-subseven-netbus-navigateur/trojan-simulator-subseven-netbus-navigateur-1.jpg"
         }
     ],
     "CERT-FR": [
@@ -249,16 +249,34 @@
     ],
     "ZDNET": [
         {
+            "titre": "Bose Noise Cancelling Wired Earbuds : la réduction de bruit sans batterie ni Bluetooth",
+            "lien": "https://www.zdnet.fr/guide-achat/les-nouveaux-ecouteurs-de-bose-a-99-dollars-me-permettent-de-rester-connecte-sans-renoncer-a-la-reduction-active-du-bruit-anc-509770.htm#xtor=RSS-1",
+            "date": "12/12/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/bose-noise-cancelling-wired-earbuds.jpg"
+        },
+        {
             "titre": "Navigateurs : 5 habitudes à abandonner dès maintenant pour améliorer leurs performances et renforcer la sécurité en 2027",
             "lien": "https://www.zdnet.fr/pratique/navigateurs-5-habitudes-a-abandonner-des-maintenant-pour-ameliorer-leurs-performances-et-renforcer-la-securite-en-2027-510031.htm#xtor=RSS-1",
             "date": "11/12/2026",
             "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/browseroptimizationhero.jpg"
         },
         {
+            "titre": "PC portables professionnels : quel modèle choisir selon le profil du salarié ?",
+            "lien": "https://www.zdnet.fr/publicite/pc-portables-professionnels-quel-modele-choisir-selon-le-profil-du-salarie-510020.htm#xtor=RSS-1",
+            "date": "11/12/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/pc-portables-professionnels-quel-modele-choisir-selon-le-pro.jpg"
+        },
+        {
             "titre": "Refroidissement : Samsung absorbe Modexus pour 14,5 milliards de dollars et muscle son offre pour les data centers",
             "lien": "https://www.zdnet.fr/actualites/refroidissement-samsung-absorbe-modexus-pour-145-milliards-de-dollars-et-muscle-son-offre-pour-les-data-centers-510022.htm#xtor=RSS-1",
             "date": "11/12/2026",
             "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/airdale_1280.jpg"
+        },
+        {
+            "titre": "PC portables professionnels : quels modèles choisir selon la taille de l’entreprise ?",
+            "lien": "https://www.zdnet.fr/publicite/pc-portables-professionnels-quels-modeles-choisir-selon-la-taille-de-lentreprise-510016.htm#xtor=RSS-1",
+            "date": "11/12/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/pc-portables-professionnels-quels-modeles-choisir-selon-la-t-1.jpg"
         },
         {
             "titre": "Hébergement Web : IONOS Plus passe à 1,20 €/mois, mais à quel prix ensuite ?",
@@ -289,24 +307,6 @@
             "lien": "https://www.zdnet.fr/actualites/fibre-optique-957-du-territoire-couvert-et-286-millions-dabonnes-509982.htm#xtor=RSS-1",
             "date": "11/12/2026",
             "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2025/05/fibre.jpg"
-        },
-        {
-            "titre": "ZDNET Morning 11/12/2026 : La Caisse des Dépôts inaugure le label Indice de Résilience Numérique, Agents IA et telco à risque, OpenAI accélère la modélisation moléculaire,...",
-            "lien": "https://www.zdnet.fr/actualites/zdnet-morning-11-12-2026-la-caisse-des-depots-inaugure-le-label-indice-de-resilience-numerique-agents-ia-et-telco-a-risque-openai-accelere-la-modelisation-moleculaire-509977.htm#xtor=RSS-1",
-            "date": "11/12/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2024/10/zdnet_1280.jpg"
-        },
-        {
-            "titre": "Mission aux États-Unis : GoMoWorld propose 9 Go à prix réduit",
-            "lien": "https://www.zdnet.fr/publicite/mission-aux-etats-unis-gomoworld-propose-9-go-a-prix-reduit-509842.htm#xtor=RSS-1",
-            "date": "11/12/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/2148184277.jpg"
-        },
-        {
-            "titre": "Comment évaluer votre dépendance IT comme la Caisse des Dépôts avec le label IRN",
-            "lien": "https://www.zdnet.fr/actualites/resilience-numerique-la-caisse-des-depots-decroche-le-premier-label-irn-509955.htm#xtor=RSS-1",
-            "date": "11/12/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2024/02/Cybersecurity-2.jpg"
         }
     ],
     "Blog Officiel Zabbix": [
@@ -373,67 +373,85 @@
     ],
     "CVE Feed": [
         {
-            "titre": "CVE-2026-150301 - Hono 4.8.0 before 4.13.23 TrieRouter Prototype Pollution via __proto__ Method",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-150301",
-            "date": "11/12/2026",
+            "titre": "CVE-2026-144982 - Default partial_chain handler skips the hostname check when the trust store holds an end-entity certificate",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-144982",
+            "date": "12/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-150304 - AzuraCast through 0.24.1 Command Injection via Media File Name in Liquidsoap Playlist",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-150304",
-            "date": "11/12/2026",
+            "titre": "CVE-2026-140329 - HTTP/2 CONTINUATION fragments keep whole socket reads alive past the header-list limit, exhausting client memory",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-140329",
+            "date": "12/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-150310 - pypdf before 7.2.0 Memory Exhaustion via /Indexed Color Space Lookup Tables",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-150310",
-            "date": "11/12/2026",
+            "titre": "CVE-2026-150428 - ADSLR HV MB4P Firmware Upload webserver os command injection",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-150428",
+            "date": "12/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-150311 - pypdf before 7.2.0 Excessive Memory Usage via Embedded File Attachments",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-150311",
-            "date": "11/12/2026",
+            "titre": "CVE-2026-150730 - Missing role check on billing dashboard sections lets operators run administrator-only Stripe actions",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-150730",
+            "date": "12/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-150312 - pypdf before 7.2.0 Excessive Memory Usage via CMap Parsing",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-150312",
-            "date": "11/12/2026",
+            "titre": "CVE-2026-150703 - Missing server check lets an administrator of any Discord server control the support bot and its billing actions",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-150703",
+            "date": "12/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-150314 - Incus before 7.7.0 Privilege Escalation via Environment Variables in Container Start Helper",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-150314",
-            "date": "11/12/2026",
+            "titre": "CVE-2026-150684 - Incus before 7.7.0 Privilege Escalation via core.trust_ca_certificates CA Mode",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-150684",
+            "date": "12/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-150315 - Incus 6.0.0 before 6.0.8 liblxc Configuration Injection via Line Breaks",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-150315",
-            "date": "11/12/2026",
+            "titre": "CVE-2026-150683 - Incus before 7.7.0 Authentication Bypass via Cluster Forwarded Requestor Headers",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-150683",
+            "date": "12/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-150316 - Incus 6.0.0 before 6.0.8 Arbitrary Host File Read via SMBIOS Type 11 Keys",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-150316",
-            "date": "11/12/2026",
+            "titre": "CVE-2026-150682 - Incus 7.3.0 before 7.7.0 Authorization Bypass via Certificate Renewal Race",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-150682",
+            "date": "12/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-150318 - Incus before 7.7.0 MAC Filtering Bypass via Bridge Forwarding Table Poisoning",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-150318",
-            "date": "11/12/2026",
+            "titre": "CVE-2026-150681 - Incus before 7.7.0 Project Restriction Bypass via Profile Rename Race",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-150681",
+            "date": "12/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-150319 - Incus before 7.7.0 Host Path Mount via Optimized ZFS Import",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-150319",
-            "date": "11/12/2026",
+            "titre": "CVE-2026-150680 - OpenEMR before 8.6.0 Missing Authorization in Comlink Telehealth moduleConfig.php",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-150680",
+            "date": "12/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         }
     ],
     "Bleeping": [
+        {
+            "titre": "EVE Online data breach exposes players' real-world identities",
+            "lien": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+            "date": "12/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+            "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+            "date": "12/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+            "lien": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+            "date": "12/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
         {
             "titre": "Ryanair data breach at payment provider impacts 500,000 passengers",
             "lien": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
@@ -473,24 +491,6 @@
         {
             "titre": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
             "lien": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-            "date": "11/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "GitHub says hackers breached 4,300 internal repos in May incident",
-            "lien": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-            "date": "11/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-            "lien": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-            "date": "11/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Microsoft confirms Windows Hello issues after December updates",
-            "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
             "date": "11/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         }
@@ -683,6 +683,18 @@
     ],
     "next.ink": [
         {
+            "titre": "☕️ Cyberattaque à la direction générale du Trésor",
+            "lien": "https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/",
+            "date": "12/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "Flock : en attendant l’iapocalypse",
+            "lien": "https://next.ink/273832/flock-en-attendant-liapocalypse/",
+            "date": "12/12/2026",
+            "image": "https://next.ink/wp-content/uploads/2026/12/Dessins-de-flock.webp"
+        },
+        {
             "titre": "« Palestine libre » : le studio de Big Walk appelle au boycott de Xbox aux Game Awards",
             "lien": "https://next.ink/273820/palestine-libre-le-studio-de-big-walk-appelle-au-boycott-de-xbox-aux-game-awards/",
             "date": "11/12/2026",
@@ -729,18 +741,6 @@
             "lien": "https://next.ink/brief-article/une-bibliotheque-python-vulnerable-pousse-home-assistant-a-publier-un-correctif-urgent/",
             "date": "11/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Microsoft corrige en urgence une nouvelle faille critique dans IIS déjà exploitée",
-            "lien": "https://next.ink/273741/microsoft-corrige-en-urgence-une-nouvelle-faille-critique-dans-iis-deja-exploitee/",
-            "date": "11/12/2026",
-            "image": "https://next.ink/wp-content/uploads/2025/07/Cadenas-ouvert3.webp"
-        },
-        {
-            "titre": "Mattel : il n’y aura pas de Barbie IA sous le sapin",
-            "lien": "https://next.ink/273537/mattel-il-ny-aura-pas-de-barbie-ia-sous-le-sapin/",
-            "date": "11/12/2026",
-            "image": "https://next.ink/wp-content/uploads/2025/06/Dediee-mattel.webp"
         }
     ]
 }
