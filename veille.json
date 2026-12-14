@@ -1,6 +1,48 @@
 {
     "IT-Connect": [
         {
+            "titre": "iLovePDF victime d’une cyberattaque : les noms et adresses e-mail d’utilisateurs ont pu être volés",
+            "lien": "https://www.it-connect.fr/ilovepdf-cyberattaque-noms-adresses-email/",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400"
+        },
+        {
+            "titre": "SoftSeal : une faille Microsoft 365 a permis d’envoyer des e-mails de phishing au nom de 101 marques",
+            "lien": "https://www.it-connect.fr/softseal-faille-microsoft-365-phishing/",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400"
+        },
+        {
+            "titre": "Proxmox VE : créer un modèle Windows Server 2025 avec Sysprep et Cloudbase-Init",
+            "lien": "https://www.it-connect.fr/proxmox-modele-windows-server-cloudbase-init/",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400"
+        },
+        {
+            "titre": "Windows Server : voici les nouveautés et changements des mises à jour de décembre 2026",
+            "lien": "https://www.it-connect.fr/mises-a-jour-decembre-2026-pour-windows-server/",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400"
+        },
+        {
+            "titre": "Panne Azure : une panne de 11 heures à cause d’un simple agent logiciel",
+            "lien": "https://www.it-connect.fr/panne-azure-storage-13-decembre-2026/",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400"
+        },
+        {
+            "titre": "WSL 3.1 : Azure Linux 4, redémarrage des conteneurs, sécurité… Découvrez les nouveautés !",
+            "lien": "https://www.it-connect.fr/wsl-3-1-azure-linux-4-nouveautes/",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400"
+        },
+        {
+            "titre": "Home Assistant : l’accès à distance coupé suite à des failles critiques dans orjson, patchez !",
+            "lien": "https://www.it-connect.fr/home-assistant-faille-orjson-mise-a-jour-2026-12-2/",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400"
+        },
+        {
             "titre": "Cryptographie : comprendre RSA, les courbes elliptiques et le post-quantique",
             "lien": "https://www.it-connect.fr/cryptographie-rsa-courbes-elliptiques-post-quantique/",
             "date": "11/12/2026",
@@ -17,51 +59,15 @@
             "lien": "https://www.it-connect.fr/h2oodwink-faille-apache-cve-2026-137827/",
             "date": "11/12/2026",
             "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400"
-        },
-        {
-            "titre": "Zorin OS 18.2 : Wine 11, polices compatibles Office, noyau Linux 7… Découvrez les nouveautés !",
-            "lien": "https://www.it-connect.fr/zorin-os-18-2-nouveautes/",
-            "date": "11/12/2026",
-            "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400"
-        },
-        {
-            "titre": "Tuta Drive passe en bêta publique : le stockage en ligne chiffré et post-quantique de Tuta",
-            "lien": "https://www.it-connect.fr/tuta-drive-beta-publique-stockage-chiffre-post-quantique/",
-            "date": "11/12/2026",
-            "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400"
-        },
-        {
-            "titre": "Anthropic interdit d’utiliser Claude pour développer de nouvelles attaques contre le chiffrement",
-            "lien": "https://www.it-connect.fr/anthropic-claude-interdit-attaques-chiffrement/",
-            "date": "11/12/2026",
-            "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400"
-        },
-        {
-            "titre": "Piratage du FBI par ShinyHunters : au moins 100 000 personnes touchées, à cause d’un correctif oublié",
-            "lien": "https://www.it-connect.fr/piratage-fbi-shinyhunters-100000-victimes/",
-            "date": "11/12/2026",
-            "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400"
-        },
-        {
-            "titre": "IIS : Microsoft corrige en urgence une faille zero-day identifiée dans la foulée de NemesIIS",
-            "lien": "https://www.it-connect.fr/cve-2026-105519-iis-faille-zero-day-correctif-urgence/",
-            "date": "11/12/2026",
-            "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400"
-        },
-        {
-            "titre": "UserLock : MFA sur Windows et contrôle des sessions Active Directory",
-            "lien": "https://www.it-connect.fr/userlock-mfa-sessions-active-directory/",
-            "date": "10/12/2026",
-            "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400"
-        },
-        {
-            "titre": "Cloudflare va couper son DNS 1.1.1.1 en Belgique le 2 janvier 2027 plutôt que de bloquer des sites pirates",
-            "lien": "https://www.it-connect.fr/cloudflare-dns-1-1-1-1-belgique-blocage/",
-            "date": "10/12/2026",
-            "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400"
         }
     ],
     "Journal du Hacker": [
+        {
+            "titre": "J’ai installé une IA chez moi",
+            "lien": "https://signal.eu.org/blog/2026/12/11/jai-installe-une-ia-chez-moi/",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
         {
             "titre": "Open Lunii : créez vos histoires Lunii avec l'IA et les voix de votre famille",
             "lien": "https://www.geeek.org/creer-histoires-lunii-ia/",
@@ -115,15 +121,57 @@
             "lien": "https://framablog.org/2026/12/09/peertube-org-decouvrez-lecosysteme-peertube-et-rejoignez-les-pairs-dans-le-forum/",
             "date": "09/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "L'April fête ses 30 ans et a lancé sa campagne de soutien financier « La prairie des lamas »",
-            "lien": "https://www.april.org/April30Ans",
-            "date": "08/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         }
     ],
     "Korben": [
+        {
+            "titre": "Je vais offrir un Kodak SlideTag à Korben pour Noël, mais ne lui dites surtout pas !",
+            "lien": "https://korben.info/je-vais-offrir-un-kodak-slidetag-a-korben-pour-noel-mais-ne-lui-dites-surtout-pas.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+            "date": "14/12/2026",
+            "image": "https://korben.info/je-vais-offrir-un-kodak-slidetag-a-korben-pour-noel-mais-ne-lui-dites-surtout-pas/je-vais-offrir-un-kodak-slidetag-a-korben-pour-noel-mais-ne-lui-dites-surtout-pas-1.jpg"
+        },
+        {
+            "titre": "Apple changerait les puces de ses serveurs d'IA en 2027",
+            "lien": "https://korben.info/apple-changerait-les-puces-de-ses-serveurs-dia-en-2027.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+            "date": "14/12/2026",
+            "image": "https://korben.info/apple-changerait-les-puces-de-ses-serveurs-dia-en-2027/apple-changerait-les-puces-de-ses-serveurs-dia-en-2027-1.jpg"
+        },
+        {
+            "titre": "iFixit Workbench, un carnet d'entretien gratuit pour vos appareils et votre voiture",
+            "lien": "https://korben.info/ifixit-workbench-un-carnet-dentretien-gratuit-pour-vos-appareils-et-votre-voiture.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+            "date": "14/12/2026",
+            "image": "https://korben.info/ifixit-workbench-un-carnet-dentretien-gratuit-pour-vos-appareils-et-votre-voiture/ifixit-workbench-un-carnet-dentretien-gratuit-pour-vos-appareils-et-votre-voiture-1.jpg"
+        },
+        {
+            "titre": "Arc lâche Mac et Windows le 22 décembre - Ce qu'il faut sauver",
+            "lien": "https://korben.info/arc-fin-22-decembre.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+            "date": "14/12/2026",
+            "image": "https://korben.info/arc-fin-22-decembre/arc-fin-22-decembre-1.webp"
+        },
+        {
+            "titre": "Portable Markdown - Un remplaçant au format PDF qui auto-vérifie son contenu",
+            "lien": "https://korben.info/portable-markdown-pmd.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+            "date": "14/12/2026",
+            "image": "https://korben.info/portable-markdown-pmd/portable-markdown-pmd-1.png"
+        },
+        {
+            "titre": "macOS tourne maintenant sur Raspberry Pi 5... d'après son auteur",
+            "lien": "https://korben.info/macos-raspberry-pi-5-malum.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+            "date": "14/12/2026",
+            "image": "https://korben.info/macos-raspberry-pi-5-malum/macos-raspberry-pi-5-malum-1.png"
+        },
+        {
+            "titre": "AI Hulud - Le ver qui attend votre prochain git pull",
+            "lien": "https://korben.info/ai-hulud-ver-agents-ia-depots.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+            "date": "14/12/2026",
+            "image": "https://korben.info/ai-hulud-ver-agents-ia-depots/ai-hulud-ver-agents-ia-depots-1.png"
+        },
+        {
+            "titre": "Korben Remote Desktop - Mon bureau à distance passe sur iPhone",
+            "lien": "https://korben.info/korben-remote-desktop-nouveautes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+            "date": "14/12/2026",
+            "image": "https://korben.info/korben-remote-desktop-nouveautes/korben-remote-desktop-nouveautes-1.jpg"
+        },
         {
             "titre": "Votre routeur MediaTek est-il une passoire Wi-Fi ?",
             "lien": "https://korben.info/mediatek-mt-wifi-faille-wpa3.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -135,54 +183,6 @@
             "lien": "https://korben.info/ledger-faille-signature-applis-crypto.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
             "date": "12/12/2026",
             "image": "https://korben.info/ledger-faille-signature-applis-crypto/ledger-faille-signature-applis-crypto-1.png"
-        },
-        {
-            "titre": "Reticulating Splines - Rejouer à SimCity 2000 sans le jeu",
-            "lien": "https://korben.info/reticulating-splines-simcity-2000.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-            "date": "12/12/2026",
-            "image": "https://korben.info/reticulating-splines-simcity-2000/reticulating-splines-simcity-2000-1.jpg"
-        },
-        {
-            "titre": "Neuromancer - Le roman culte des hackers enfin adapté en série",
-            "lien": "https://korben.info/neuromancer-serie-apple-tv.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-            "date": "12/12/2026",
-            "image": "https://korben.info/neuromancer-serie-apple-tv/neuromancer-serie-apple-tv-1.jpg"
-        },
-        {
-            "titre": "Olo - Le bureau BeOS revient sous Linux, en Rust",
-            "lien": "https://korben.info/olo-bureau-linux-beos-rust.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-            "date": "12/12/2026",
-            "image": "https://korben.info/olo-bureau-linux-beos-rust/olo-bureau-linux-beos-rust-1.png"
-        },
-        {
-            "titre": "Fuite Ryanair - Méfiez-vous des faux mails de réservation",
-            "lien": "https://korben.info/ryanair-fuite-donnees-apexx.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-            "date": "12/12/2026",
-            "image": "https://korben.info/ryanair-fuite-donnees-apexx/ryanair-fuite-donnees-apexx-1.jpg"
-        },
-        {
-            "titre": "Piratage de GitHub - On connaît enfin les détails",
-            "lien": "https://korben.info/github-incident-mai-depots-internes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-            "date": "11/12/2026",
-            "image": "https://korben.info/github-incident-mai-depots-internes/github-incident-mai-depots-internes-1.jpg"
-        },
-        {
-            "titre": "Une belle fuite dans HDCP 2.x mais pas de quoi enregistrer Netflix pour autant",
-            "lien": "https://korben.info/hdcp-2-cles-privees-firmwares-ecrans.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-            "date": "11/12/2026",
-            "image": "https://korben.info/hdcp-2-cles-privees-firmwares-ecrans/hdcp-2-cles-privees-firmwares-ecrans-1.jpg"
-        },
-        {
-            "titre": "Luciole - Le LLM ouvert qui cause français",
-            "lien": "https://korben.info/openllm-france-luciole-llm.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-            "date": "11/12/2026",
-            "image": "https://korben.info/openllm-france-luciole-llm/openllm-france-luciole-llm-1.png"
-        },
-        {
-            "titre": "GTA VI - Manni L. Perez primée après des années de silence",
-            "lien": "https://korben.info/gta-vi-acteurs-secret-manni-perez.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-            "date": "11/12/2026",
-            "image": "https://korben.info/gta-vi-acteurs-secret-manni-perez/gta-vi-acteurs-secret-manni-perez-1.webp"
         }
     ],
     "CERT-FR": [
@@ -249,64 +249,64 @@
     ],
     "ZDNET": [
         {
-            "titre": "Bose Noise Cancelling Wired Earbuds : la réduction de bruit sans batterie ni Bluetooth",
-            "lien": "https://www.zdnet.fr/guide-achat/les-nouveaux-ecouteurs-de-bose-a-99-dollars-me-permettent-de-rester-connecte-sans-renoncer-a-la-reduction-active-du-bruit-anc-509770.htm#xtor=RSS-1",
-            "date": "12/12/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/bose-noise-cancelling-wired-earbuds.jpg"
+            "titre": "Cette alternative open source à Facebook a attiré 98 000 utilisateurs en seulement 3 jours, voici pourquoi",
+            "lien": "https://www.zdnet.fr/actualites/cette-alternative-open-source-a-facebook-a-attire-98-000-utilisateurs-en-seulement-3-jours-voici-pourquoi-510100.htm#xtor=RSS-1",
+            "date": "14/12/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/gettyimages-2278853705-scaled.jpg"
         },
         {
-            "titre": "Navigateurs : 5 habitudes à abandonner dès maintenant pour améliorer leurs performances et renforcer la sécurité en 2027",
-            "lien": "https://www.zdnet.fr/pratique/navigateurs-5-habitudes-a-abandonner-des-maintenant-pour-ameliorer-leurs-performances-et-renforcer-la-securite-en-2027-510031.htm#xtor=RSS-1",
-            "date": "11/12/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/browseroptimizationhero.jpg"
+            "titre": "Voici les gagnants et les perdants de l'IA en 2026, du très utile au tout simplement maléfique",
+            "lien": "https://www.zdnet.fr/actualites/voici-les-gagnants-et-les-perdants-de-lia-en-2026-du-tres-utile-au-tout-simplement-malefique-510096.htm#xtor=RSS-1",
+            "date": "14/12/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/shiny-purple-trophies-celebrating-victory-on-a-vibrant-blue-background-stock-photo-scaled.jpg"
         },
         {
-            "titre": "PC portables professionnels : quel modèle choisir selon le profil du salarié ?",
-            "lien": "https://www.zdnet.fr/publicite/pc-portables-professionnels-quel-modele-choisir-selon-le-profil-du-salarie-510020.htm#xtor=RSS-1",
-            "date": "11/12/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/pc-portables-professionnels-quel-modele-choisir-selon-le-pro.jpg"
+            "titre": "Osez l'IA : Bercy relance ses 600 ambassadeurs pour convertir enfin les PME",
+            "lien": "https://www.zdnet.fr/actualites/osez-lia-bercy-relance-ses-600-ambassadeurs-pour-convertir-enfin-les-pme-510110.htm#xtor=RSS-1",
+            "date": "14/12/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/09/polyvalence-ere-agents-ia-pratique-.jpg"
         },
         {
-            "titre": "Refroidissement : Samsung absorbe Modexus pour 14,5 milliards de dollars et muscle son offre pour les data centers",
-            "lien": "https://www.zdnet.fr/actualites/refroidissement-samsung-absorbe-modexus-pour-145-milliards-de-dollars-et-muscle-son-offre-pour-les-data-centers-510022.htm#xtor=RSS-1",
-            "date": "11/12/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/airdale_1280.jpg"
+            "titre": "Analyse des sentiments sans recours au cloud : la démo de HP sur un mini-PC... à 8 300 €",
+            "lien": "https://www.zdnet.fr/informatique/analyse-des-sentiments-sans-recours-au-cloud-la-demo-de-hp-sur-un-mini-pc-a-8-300-e-510021.htm#xtor=RSS-1",
+            "date": "14/12/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/hp-amplifystations-accueil-seattle-091226phmoctarkane.jpg.jpg"
         },
         {
-            "titre": "PC portables professionnels : quels modèles choisir selon la taille de l’entreprise ?",
-            "lien": "https://www.zdnet.fr/publicite/pc-portables-professionnels-quels-modeles-choisir-selon-la-taille-de-lentreprise-510016.htm#xtor=RSS-1",
-            "date": "11/12/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/pc-portables-professionnels-quels-modeles-choisir-selon-la-t-1.jpg"
+            "titre": "Supernova Launcher : le digne héritier de Nova sur Android, gratuit et sans pistage",
+            "lien": "https://www.zdnet.fr/pratique/supernova-launcher-le-digne-heritier-de-nova-sur-android-gratuit-et-sans-pistage-509790.htm#xtor=RSS-1",
+            "date": "14/12/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/nova.jpg"
         },
         {
-            "titre": "Hébergement Web : IONOS Plus passe à 1,20 €/mois, mais à quel prix ensuite ?",
-            "lien": "https://www.zdnet.fr/publicite/hebergement-web-ionos-plus-passe-a-120-e-mois-mais-a-quel-prix-ensuite-509850.htm#xtor=RSS-1",
-            "date": "11/12/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/127747-1.jpg"
+            "titre": "ESET Home Security Premium : la solution de sécurité est-elle à la hauteur de sa réputation ?",
+            "lien": "https://www.zdnet.fr/publicite/eset-home-security-premium-la-solution-de-securite-est-elle-a-la-hauteur-de-sa-reputation-509382.htm#xtor=RSS-1",
+            "date": "14/12/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/eset-1.png"
         },
         {
-            "titre": "eSIM de voyage : comment recevoir vos codes de connexion par SMS à l’étranger ?",
-            "lien": "https://www.zdnet.fr/guide-achat/esim-de-voyage-comment-recevoir-vos-codes-de-connexion-par-sms-a-letranger-509435.htm#xtor=RSS-1",
-            "date": "11/12/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/code-bancaire-au-sommet-enneige.png"
+            "titre": "Stéphane Bouché, Secuserve : Ordinateur quantique : vos e-mails d’aujourd’hui pourraient être lus demain",
+            "lien": "https://www.zdnet.fr/tribune/stephane-bouche-secuserve-ordinateur-quantique-vos-e-mails-daujourdhui-pourraient-etre-lus-demain-509487.htm#xtor=RSS-1",
+            "date": "14/12/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/stephane-bouche.jpg"
         },
         {
-            "titre": "PC IA en entreprise : HP isole les agents dans des micro-VM pour rassurer les DSI",
-            "lien": "https://www.zdnet.fr/actualites/pc-ia-en-entreprise-hp-isole-les-agents-dans-des-micro-vm-pour-rassurer-les-dsi-509994.htm#xtor=RSS-1",
-            "date": "11/12/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/media@2x2-1-099.avif"
+            "titre": "Pourquoi Microsoft ne parle plus du tout de « Windows Recall » ?",
+            "lien": "https://www.zdnet.fr/actualites/pourquoi-microsoft-ne-parle-plus-du-tout-de-windows-recall-510091.htm#xtor=RSS-1",
+            "date": "14/12/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/1fcabcc1-08eb-425c-aa9e-d2ddc4d54fa9-scaled.jpg"
         },
         {
-            "titre": "Députés et sénateurs scellent l'accord sur NIS 2 et DORA",
-            "lien": "https://www.zdnet.fr/actualites/deputes-et-senateurs-scellent-laccord-sur-nis-2-et-dora-509987.htm#xtor=RSS-1",
-            "date": "11/12/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2024/02/Chiffrement-2.jpg"
+            "titre": "Fin du on-prem Atlassian : comment les DSI françaises préparent la sortie avec l’open source",
+            "lien": "https://www.zdnet.fr/actualites/fin-du-on-prem-atlassian-comment-les-dsi-francaises-preparent-la-sortie-avec-lopen-source-510082.htm#xtor=RSS-1",
+            "date": "14/12/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/open-source_classeur.jpg"
         },
         {
-            "titre": "Fibre optique : 95,7 % du territoire couvert et 28,6 millions d'abonnés",
-            "lien": "https://www.zdnet.fr/actualites/fibre-optique-957-du-territoire-couvert-et-286-millions-dabonnes-509982.htm#xtor=RSS-1",
-            "date": "11/12/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2025/05/fibre.jpg"
+            "titre": "Fin du cuivre : coupure dans 2 148 communes dès janvier 2027, Orange mobilise Suez",
+            "lien": "https://www.zdnet.fr/actualites/fin-du-cuivre-coupure-dans-2-148-communes-des-janvier-2027-orange-mobilise-suez-510086.htm#xtor=RSS-1",
+            "date": "14/12/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2024/02/Cuivre20fils20A-1.jpg"
         }
     ],
     "Blog Officiel Zabbix": [
@@ -373,131 +373,161 @@
     ],
     "CVE Feed": [
         {
-            "titre": "CVE-2026-150737 - Tenda AC8 setWifi stack-based overflow",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-150737",
-            "date": "13/12/2026",
+            "titre": "CVE-2026-107101 - HX Authentication Bypass via Host Header Injection",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-107101",
+            "date": "14/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-150725 - D-Link E15 DHMAPI Login Action httpd null pointer dereference",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-150725",
-            "date": "13/12/2026",
+            "titre": "CVE-2026-107105 - FireEye HX Console Arbitrary File Upload Vulnerability",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-107105",
+            "date": "14/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-126603 - Authorization Bypass Through User-Controlled Key in Crafty Controller",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-126603",
-            "date": "13/12/2026",
+            "titre": "CVE-2026-13403 - Trellix HX Console Server-Side Request Forgery",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-13403",
+            "date": "14/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-114465 - Authorization Bypass Through User-Controlled Key in Crafty Controller",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-114465",
-            "date": "13/12/2026",
+            "titre": "CVE-2026-150227 - OpenClaw before 2026.10.1 Arbitrary Code Execution via Homebrew Env Vars",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-150227",
+            "date": "14/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-151073 - D-Link DIR-820LW through 1.01ALB12 OS Command Injection via api_page",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-151073",
-            "date": "13/12/2026",
+            "titre": "CVE-2026-151789 - JetBrains Hub OAuth Redirect URI Injection Vulnerability",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-151789",
+            "date": "14/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-151068 - Celery through 5.7.0 Cleartext Credential Transmission via CouchDB Result Backend",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-151068",
-            "date": "13/12/2026",
+            "titre": "CVE-2026-151788 - JetBrains Hub Cross-Organization Account Takeover Vulnerability",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-151788",
+            "date": "14/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-151067 - pypiserver through 2.4.3 Denial of Service via Unbounded XML-RPC Request in /RPC2",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-151067",
-            "date": "13/12/2026",
+            "titre": "CVE-2026-151785 - JetBrains Hub Authentication Bypass via Account Linking",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-151785",
+            "date": "14/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-151066 - D-Link DIR-820L 2.02B04 through 2.03B01 Path Traversal via jjhttpd cfg_op.ccp",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-151066",
-            "date": "13/12/2026",
+            "titre": "CVE-2026-151772 - RomM before 5.5.0-beta.2 Improper Authentication via OIDC Email Fallback Account Linking",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-151772",
+            "date": "14/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-151064 - Question2Answer through 1.8.8 Weak Password Recovery via Reusable Unsubscribe emailcode",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-151064",
-            "date": "13/12/2026",
+            "titre": "CVE-2026-151771 - D-Link DIR-816L through 2.06b09_beta OS Command Injection via UPnP GENA CALLBACK Header",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-151771",
+            "date": "14/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-151063 - SD.Next through 2026-12-01 CSRF to Code Execution via /sdapi/v1/upload",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-151063",
-            "date": "13/12/2026",
+            "titre": "CVE-2026-151770 - Dolibarr ERP CRM before 24.0.3 Incorrect Authorization via Website .htaccess Editor",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-151770",
+            "date": "14/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         }
     ],
     "Bleeping": [
         {
+            "titre": "Official Windows Mailbird installer compromised to push malware",
+            "lien": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+            "lien": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+            "lien": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "Backup is now a security control: Building the 2027 MSP stack",
+            "lien": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+            "lien": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "Microsoft: Windows Server 2016 reaches end of support next month",
+            "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "Microsoft says December security updates may fail on some PCs",
+            "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "Deloitte discloses data breach affecting employee payroll info",
+            "lien": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "Microsoft releases emergency fix for Windows Bluetooth issues",
+            "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
             "titre": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
             "lien": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
             "date": "13/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "EVE Online data breach exposes players' real-world identities",
-            "lien": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-            "date": "12/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-            "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-            "date": "12/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-            "lien": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-            "date": "12/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Ryanair data breach at payment provider impacts 500,000 passengers",
-            "lien": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-            "date": "11/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-            "lien": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-            "date": "11/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Czech government shuts down IT systems to contain cyberattack",
-            "lien": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-            "date": "11/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Unpatched critical orjson Python library flaws allow code execution",
-            "lien": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-            "date": "11/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "FL Studio tells users 'please update' to fix code execution flaw",
-            "lien": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-            "date": "11/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-            "lien": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-            "date": "11/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         }
     ],
     "LeMagIT": [
         {
-            "titre": "NemesIIS : la vulnérabilité de Microsoft IIS sème le chaos",
+            "titre": "Gemini se connecte à Salesforce, Slack et Tableau",
+            "lien": "https://www.lemagit.fr/actualites/366655953/Gemini-se-connecte-a-Salesforce-Slack-et-Tableau",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "La flotte d’agents IA de CMA CGM",
+            "lien": "https://www.lemagit.fr/etude/La-flotte-dagents-IA-de-CMA-CGM",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "De ClickFix à Rhysida : une litanie d’occasions manquées",
+            "lien": "https://www.lemagit.fr/etude/De-ClickFix-a-Rhysida-une-litanie-doccasions-manquees",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "Ransomware : Akira frappé par une opération judiciaire internationale",
+            "lien": "https://www.lemagit.fr/actualites/366655861/Ransomware-Akira-frappe-par-une-operation-judiciaire-internationale",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "Stockage de sauvegardes : Cubixion, un nouveau Wasabi européen",
+            "lien": "https://www.lemagit.fr/actualites/366655883/Stockage-de-sauvegardes-Cubixion-un-nouveau-Wasabi-europeen",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "NemesIIS : la vulnérabilité de Microsoft IIS sème le chaos",
             "lien": "https://www.lemagit.fr/actualites/366655859/NemesIIS-la-vulnerabilite-de-Microsoft-IIS-seme-le-chaos",
             "date": "11/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
@@ -525,39 +555,39 @@
             "lien": "https://www.lemagit.fr/actualites/366655669/La-reponse-a-incident-face-a-lIA-noyes-entre-adversaires-augmentes-et-incidents-auto-infliges",
             "date": "10/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Comment passer au SOC autonome",
-            "lien": "https://www.lemagit.fr/conseil/Comment-passer-au-SOC-autonome",
-            "date": "10/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Accompagnement IA : Devoteam formera 300 ingénieurs FDE avec AWS",
-            "lien": "https://www.lemagit.fr/actualites/366655783/Accompagnement-IA-Devoteam-formera-300-ingenieurs-FDE-avec-AWS",
-            "date": "10/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Google prépare la disponibilité générale de Gemini agent pour 2027",
-            "lien": "https://www.lemagit.fr/actualites/366655781/Google-prepare-la-disponibilite-generale-de-Gemini-agent-pour-2027",
-            "date": "09/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "NemesIIS : la faille de pré-authentification d’IIS et ASP.NET déjà exploitée en masse",
-            "lien": "https://www.lemagit.fr/actualites/366655833/NemesIIS-la-faille-pre-authentification-dIIS-et-ASPNET-deja-exploitee-en-masse",
-            "date": "09/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Microsoft : un patch tuesday de décembre colossal",
-            "lien": "https://www.lemagit.fr/actualites/366655813/Microsoft-un-patch-tuesday-de-decembre-colossal",
-            "date": "09/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         }
     ],
     "L'informaticien": [
+        {
+            "titre": "Orange et Suez unis pour recycler le cuivre",
+            "lien": "https://www.linformaticien.com/931-mobilite/65604-orange-et-suez-unis-pour-recycler-le-cuivre.html",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "Databricks ajoute du Genie dans les services financiers",
+            "lien": "https://www.linformaticien.com/magazine/tendances/941-ia/65603-databricks-ajoute-du-genie-dans-les-services-financiers.html",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "Zimperium alerte sur différents types d’attaques sur les mobiles",
+            "lien": "https://www.linformaticien.com/magazine/cybersecurite/65602-zimperium-alerte-sur-differents-types-d-attaques-sur-les-mobiles.html",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "Alice & Bob retenu pour la seconde phase de Proqcima",
+            "lien": "https://www.linformaticien.com/magazine/technologie/65600-alice-bob-retenu-pour-la-seconde-phase-de-proqcima.html",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "Nouvel incident sur Azure",
+            "lien": "https://www.linformaticien.com/magazine/cloud/65599-nouvel-incident-sur-azure.html",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
         {
             "titre": "Un accord trouvé sur la transposition de NIS 2",
             "lien": "https://www.linformaticien.com/924-republique-numerique/65598-un-accord-trouve-sur-la-transposition-de-nis-2.html",
@@ -587,42 +617,54 @@
             "lien": "https://www.linformaticien.com/magazine/cloud/65594-aws-et-azure-dans-le-viseur-de-la-commission-europeenne.html",
             "date": "11/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "La Société Générale lance une offre d’exécution sur les cryptoactifs",
-            "lien": "https://www.linformaticien.com/magazine/tendances/943-blockchain/65593-la-societe-generale-lance-une-offre-d-execution-sur-les-cryptoactifs.html",
-            "date": "10/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Atos rejoint l’OSPO",
-            "lien": "https://www.linformaticien.com/magazine/logiciel/65592-atos-rejoint-l-ospo.html",
-            "date": "10/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Le marché du numérique se redresse",
-            "lien": "https://www.linformaticien.com/magazine/tendances/65591-le-marche-du-numerique-se-redresse.html",
-            "date": "10/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "L’armée de l’air expérimente l’IA en vol",
-            "lien": "https://www.linformaticien.com/magazine/tendances/941-ia/65590-l-armee-de-l-air-experimente-l-ia-en-vol.html",
-            "date": "10/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Cloudflare quitte la Belgique",
-            "lien": "https://www.linformaticien.com/magazine/cloud/65589-cloudflare-quitte-la-belgique.html",
-            "date": "10/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         }
     ],
     "ChannelNews": [
         {
+            "titre": "Sébastien Lescop : « Quitter AWS et Azure devient plus simple, encore faut-il avoir où aller »",
+            "lien": "https://www.channelnews.fr/sebastien-lescop-quitter-aws-et-azure-devient-plus-simple-encore-faut-il-avoir-ou-aller-160648",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "GAIA Labs confie aux MSP la revente de collègues IA qu’ils pilotent client par client",
+            "lien": "https://www.channelnews.fr/gaia-labs-msp-revente-collegues-ia-160230",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "Cheops Technology fait évoluer son cloud avec Morpheus de HPE",
+            "lien": "https://www.channelnews.fr/cheops-technology-fait-evoluer-son-cloud-avec-morpheus-de-hpe-160645",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "Ingram Micro : Frederic Allexandre succède à Franck Navarro à la tête de la division cybersécurité",
+            "lien": "https://www.channelnews.fr/ingram-micro-frederic-allexandre-succede-a-franck-navarro-a-la-tete-de-la-division-cybersecurite-160661",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "LDLC améliore sa rentabilité malgré le recul de ses ventes",
+            "lien": "https://www.channelnews.fr/ldlc-ameliore-sa-rentabilite-malgre-le-recul-de-ses-ventes-160632",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "« Dans toutes les migrations que nous accompagnons, le plus douloureux, c’est toujours la messagerie »",
+            "lien": "https://www.channelnews.fr/dans-toutes-les-migrations-que-nous-accompagnons-le-plus-douloureux-cest-toujours-la-messagerie-159848",
+            "date": "14/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
             "titre": "TVH Consulting acquiert Delphisoft, un partenaire Microsoft",
             "lien": "https://www.channelnews.fr/tvh-consulting-acquiert-delphisoft-un-partenaire-microsoft-160637",
+            "date": "11/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "« La grande question, souvent, c’est où sont mes données ? »",
+            "lien": "https://www.channelnews.fr/la-grande-question-souvent-cest-ou-sont-mes-donnees-160409",
             "date": "11/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
@@ -637,110 +679,68 @@
             "lien": "https://www.channelnews.fr/microsoft-une-faille-critique-diis-et-dasp-net-deja-massivement-exploitee-160608",
             "date": "11/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Be-Cloud poursuit son expansion européenne avec le rachat d’IT sure",
-            "lien": "https://www.channelnews.fr/be-cloud-poursuit-son-expansion-europeenne-avec-le-rachat-dit-sure-160615",
-            "date": "11/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Sekoia intègre le premier Magic Quadrant de Gartner dédié aux ISOC",
-            "lien": "https://www.channelnews.fr/sekoia-integre-le-premier-magic-quadrant-de-gartner-dedie-aux-isoc-160620",
-            "date": "10/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Zoho poursuit sa conquête du marché français avec un réseau de partenaires qui continue de s’étoffer",
-            "lien": "https://www.channelnews.fr/zoho-poursuit-sa-conquete-du-marche-francais-avec-un-reseau-de-partenaires-qui-continue-de-setoffer-160627",
-            "date": "10/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Sqorus rachète Impactera",
-            "lien": "https://www.channelnews.fr/sqorus-rachete-impactera-160612",
-            "date": "10/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Odoo franchit le cap des 10 milliards d’euros de valorisation",
-            "lien": "https://www.channelnews.fr/odoo-franchit-le-cap-des-10-milliards-deuros-de-valorisation-160598",
-            "date": "10/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "IBM et AWS renforcent leur alliance autour de l’IA agentique et du post-quantique",
-            "lien": "https://www.channelnews.fr/ibm-et-aws-renforcent-leur-alliance-autour-de-lia-agentique-et-du-post-quantique-160601",
-            "date": "10/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "« La dépendance n’est pas un péché, c’est un risque »",
-            "lien": "https://www.channelnews.fr/la-dependance-nest-pas-un-peche-cest-un-risque-159846",
-            "date": "10/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         }
     ],
     "next.ink": [
         {
-            "titre": "☕️ Cyberattaque à la direction générale du Trésor",
-            "lien": "https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/",
-            "date": "12/12/2026",
+            "titre": "Dario Amodei veut ralentir l’IA avant qu’elle ne nous échappe",
+            "lien": "https://next.ink/274007/dario-amodei-veut-ralentir-lia-avant-quelle-ne-nous-echappe/",
+            "date": "14/12/2026",
+            "image": "https://next.ink/wp-content/uploads/2026/06/Anthropic.webp"
+        },
+        {
+            "titre": "☕️ Microsoft 365 : un « problème réseau » entraîne des difficultés d’accès à Teams ou Sharepoint",
+            "lien": "https://next.ink/brief-article/microsoft-365-un-probleme-reseau-entraine-des-difficultes-dacces-a-teams-ou-sharepoint/",
+            "date": "14/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "Flock : en attendant l’iapocalypse",
-            "lien": "https://next.ink/273832/flock-en-attendant-liapocalypse/",
-            "date": "12/12/2026",
-            "image": "https://next.ink/wp-content/uploads/2026/12/Dessins-de-flock.webp"
+            "titre": "La faille NemesIIS dans IIS est largement exploitée",
+            "lien": "https://next.ink/273973/la-faille-nemesiis-dans-iis-est-largement-exploitee/",
+            "date": "14/12/2026",
+            "image": "https://next.ink/wp-content/uploads/2026/12/Passoire.webp"
         },
         {
-            "titre": "« Palestine libre » : le studio de Big Walk appelle au boycott de Xbox aux Game Awards",
-            "lien": "https://next.ink/273820/palestine-libre-le-studio-de-big-walk-appelle-au-boycott-de-xbox-aux-game-awards/",
-            "date": "11/12/2026",
-            "image": "https://next.ink/wp-content/uploads/2026/12/big-walk.jpg"
-        },
-        {
-            "titre": "L’IA générative en entreprise : une utilisation pour des tâches superficielles",
-            "lien": "https://next.ink/273767/lia-generative-en-entreprise-une-utilisation-pour-des-taches-superficielles/",
-            "date": "11/12/2026",
-            "image": "https://next.ink/wp-content/uploads/2024/11/Jmm-ia-work3.webp"
-        },
-        {
-            "titre": "OpenAI s’installe à Shanghai pour préparer ses appareils IA",
-            "lien": "https://next.ink/273797/openai-sinstalle-a-shanghai-pour-preparer-ses-appareils-ia/",
-            "date": "11/12/2026",
-            "image": "https://next.ink/wp-content/uploads/2025/08/Openai2.webp"
-        },
-        {
-            "titre": "☕️ Apple lance un programme de crédit pour l’iPhone : un impayé peut bloquer des apps",
-            "lien": "https://next.ink/brief-article/apple-lance-un-programme-de-credit-pour-liphone-un-impaye-peut-bloquer-des-apps/",
-            "date": "11/12/2026",
+            "titre": "☕️ Meta accusée d’avoir scanné de nombreux livres pour entrainer ses IA",
+            "lien": "https://next.ink/brief-article/meta-accusee-davoir-scanne-de-nombreux-livres-pour-entrainer-ses-ia/",
+            "date": "14/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "Deux systèmes du Cyber Command américain ont été infiltrés par des pirates étrangers",
-            "lien": "https://next.ink/273751/deux-systemes-du-cyber-command-americain-ont-ete-infiltres-par-des-pirates-etrangers/",
-            "date": "11/12/2026",
-            "image": "https://next.ink/wp-content/uploads/2024/11/Llama.webp"
+            "titre": "Poutine propose aux USA d’installer des data centers dans des mines de charbon en Sibérie",
+            "lien": "https://next.ink/273905/poutine-propose-aux-usa-dinstaller-des-data-centers-dans-des-mines-de-charbon-en-siberie/",
+            "date": "14/12/2026",
+            "image": "https://next.ink/wp-content/uploads/2024/01/desinformlation_politique1.jpg"
         },
         {
-            "titre": "☕️ Le vol de données du FBI par ShinyHunters concernerait 100 000 personnes",
-            "lien": "https://next.ink/brief-article/le-vol-de-donnees-du-fbi-par-shinyhunters-concernerait-100-000-personnes/",
-            "date": "11/12/2026",
+            "titre": "EVE Online : une fuite de données pourrait démasquer les espions du jeu",
+            "lien": "https://next.ink/273977/eve-online-une-fuite-de-donnees-pourrait-demasquer-les-espions-du-jeu/",
+            "date": "14/12/2026",
+            "image": "https://next.ink/wp-content/uploads/2026/12/eve-online.jpg"
+        },
+        {
+            "titre": "OpenAI sort GPT-6.3 Astra pour essayer de relancer sa croissance",
+            "lien": "https://next.ink/273890/openai-sort-gpt-6-3-astra-pour-essayer-de-relancer-sa-croissance/",
+            "date": "14/12/2026",
+            "image": "https://next.ink/wp-content/uploads/2026/12/Openai-finances.webp"
+        },
+        {
+            "titre": "☕️ La fondation Wikimedia explique avoir triplé sa facture hardware",
+            "lien": "https://next.ink/brief-article/la-fondation-wikimedia-explique-avoir-triple-sa-facture-hardware/",
+            "date": "14/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "☕️ Cybersécurité : le projet de loi Résilience passe l’étape de la commission mixte paritaire",
-            "lien": "https://next.ink/brief-article/cybersecurite-le-projet-de-loi-resilience-passe-letape-de-la-commission-mixte-paritaire/",
-            "date": "11/12/2026",
+            "titre": "☕️ Discord Phoenix : la version native en Rust est en test chez les abonnés Nitro",
+            "lien": "https://next.ink/brief-article/discord-phoenix-la-version-native-en-rust-est-en-test-chez-les-abonnes-nitro/",
+            "date": "14/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "☕️ Une bibliothèque Python vulnérable pousse Home Assistant à publier un correctif urgent",
-            "lien": "https://next.ink/brief-article/une-bibliotheque-python-vulnerable-pousse-home-assistant-a-publier-un-correctif-urgent/",
-            "date": "11/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+            "titre": "Sept mois après l’incident, GitHub confirme que des données clients ont été exfiltrées",
+            "lien": "https://next.ink/273864/sept-mois-apres-lincident-github-confirme-que-des-donnees-clients-ont-ete-exfiltrees/",
+            "date": "14/12/2026",
+            "image": "https://next.ink/wp-content/uploads/2026/09/Feu-poudre-pirate1.webp"
         }
     ]
 }
