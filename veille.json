@@ -125,6 +125,12 @@
     ],
     "Korben": [
         {
+            "titre": "Livres piratés - Meta rattrapé par son client BitTorrent",
+            "lien": "https://korben.info/meta-seeder-annas-archive.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+            "date": "19/12/2026",
+            "image": "https://korben.info/meta-seeder-annas-archive/meta-seeder-annas-archive-1.jpg"
+        },
+        {
             "titre": "Origami Studio est libre, mais pas encore dispo ailleurs que sous Mac",
             "lien": "https://korben.info/origami-studio-open-source.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
             "date": "19/12/2026",
@@ -177,12 +183,6 @@
             "lien": "https://korben.info/epstein-papiers-dechiquetes-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
             "date": "18/12/2026",
             "image": "https://korben.info/epstein-papiers-dechiquetes-ia/epstein-papiers-dechiquetes-ia-1.jpg"
-        },
-        {
-            "titre": "macOS livrait son trousseau Système à tout programme local qui en faisait la demande",
-            "lien": "https://korben.info/macos-securityd-cle-trousseau-systeme.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-            "date": "18/12/2026",
-            "image": "https://korben.info/macos-securityd-cle-trousseau-systeme/macos-securityd-cle-trousseau-systeme-1.jpg"
         }
     ],
     "CERT-FR": [
@@ -249,10 +249,40 @@
     ],
     "ZDNET": [
         {
+            "titre": "Cadeaux de Noël : Avast aide à repérer les faux sites avec une offre à prix réduit",
+            "lien": "https://www.zdnet.fr/publicite/cadeaux-de-noel-avast-aide-a-reperer-les-faux-sites-avec-une-offre-a-prix-reduit-510335.htm#xtor=RSS-1",
+            "date": "20/12/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/2086.jpg"
+        },
+        {
+            "titre": "Niri sur LumaOS : la mosaïque de fenêtres enfin accessible aux débutants sous Linux",
+            "lien": "https://www.zdnet.fr/pratique/niri-sur-lumaos-la-mosaique-de-fenetres-enfin-accessible-aux-debutants-sous-linux-510525.htm#xtor=RSS-1",
+            "date": "20/12/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/lumaos.jpg"
+        },
+        {
+            "titre": "Piratage au Crédit mutuel Arkéa, 220 millions d'euros volés sur cinq mois",
+            "lien": "https://www.zdnet.fr/actualites/piratage-au-credit-mutuel-arkea-220-millions-deuros-voles-sur-cinq-mois-510588.htm#xtor=RSS-1",
+            "date": "19/12/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2024/02/Vol20donnees.jpg"
+        },
+        {
+            "titre": "Foqos : l'appli gratuite et open source qui bloque vos applications distrayantes sur iPhone",
+            "lien": "https://www.zdnet.fr/pratique/foqos-lappli-gratuite-et-open-source-qui-bloque-vos-applications-distrayantes-sur-iphone-510402.htm#xtor=RSS-1",
+            "date": "19/12/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/foqos.jpg"
+        },
+        {
+            "titre": "Derniers e-mails avant les vacances (ou retour de congés en janvier) : laissez Gemini rédiger vos messages Gmail pour économiser votre énergie",
+            "lien": "https://www.zdnet.fr/pratique/derniers-e-mails-avant-les-vacances-ou-retour-de-conges-en-janvier-laissez-gemini-rediger-vos-messages-gmail-pour-economiser-votre-energie-509666.htm#xtor=RSS-1",
+            "date": "19/12/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/gemini_generated_image_cwfhcocwfhcocwfh13.jpeg"
+        },
+        {
             "titre": "Long trajet pour les vacances ? Les 10 réglages Google Maps à modifier dès maintenant",
             "lien": "https://www.zdnet.fr/pratique/long-trajet-pour-les-vacances-les-10-reglages-google-maps-a-modifier-des-maintenant-509644.htm#xtor=RSS-1",
             "date": "19/12/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/gemini_generated_image_1cpykd1cpykd1cpy.jpeg"
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/gemini_generated_image_c998ce7ec43ef18b.jpeg"
         },
         {
             "titre": "Hébergement Web : IONOS propose 12 mois à 1 € HT avec son pack Plus",
@@ -277,36 +307,6 @@
             "lien": "https://www.zdnet.fr/pratique/applications-android-oubliees-2-methodes-rapides-pour-faire-le-tri-sans-risque-et-une-alternative-510563.htm#xtor=RSS-1",
             "date": "18/12/2026",
             "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/unusedhero.webp"
-        },
-        {
-            "titre": "Ingo Philipp, UiPath : Pourquoi l’IA qui code rend les testeurs indispensables",
-            "lien": "https://www.zdnet.fr/tribune/ingo-philipp-uipath-pourquoi-lia-qui-code-rend-les-testeurs-indispensables-509745.htm#xtor=RSS-1",
-            "date": "18/12/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/ingo-philipp.jpg"
-        },
-        {
-            "titre": "Excel vous permet désormais d'annuler les modifications apportées individuellement par Copilot, mais avec des limites",
-            "lien": "https://www.zdnet.fr/actualites/excel-vous-permet-desormais-dannuler-les-modifications-apportees-individuellement-par-copilot-mais-avec-des-limites-510558.htm#xtor=RSS-1",
-            "date": "18/12/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/dsc05843-scaled.webp"
-        },
-        {
-            "titre": "Google Discover disparaît des lanceurs Android tiers : bug ou fermeture assumée ?",
-            "lien": "https://www.zdnet.fr/actualites/google-discover-disparait-des-lanceurs-android-tiers-bug-ou-fermeture-assumee-510553.htm#xtor=RSS-1",
-            "date": "18/12/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/gettyimages-1237940023_9561fc-scaled.webp"
-        },
-        {
-            "titre": "Faille critique dans Wallix Bastion : Synacktiv publie un exploit développé avec l'IA",
-            "lien": "https://www.zdnet.fr/actualites/faille-critique-dans-wallix-bastion-synacktiv-publie-un-exploit-developpe-avec-lia-510546.htm#xtor=RSS-1",
-            "date": "18/12/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2024/05/cyber-4610993_1280.jpg"
-        },
-        {
-            "titre": "Mistral AI dévoile Mistral 5 Flash et Nano, ses premiers modèles bâtis sur NVIDIA Nemotron 4",
-            "lien": "https://www.zdnet.fr/actualites/mistral-ai-devoile-mistral-5-flash-et-nano-ses-premiers-modeles-batis-sur-nvidia-nemotron-4-510544.htm#xtor=RSS-1",
-            "date": "18/12/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2025/01/mistral-ai-small-3.jpg"
         }
     ],
     "Blog Officiel Zabbix": [
@@ -373,67 +373,79 @@
     ],
     "CVE Feed": [
         {
-            "titre": "CVE-2026-118130 - Gravity Forms <= 3.2.2 - Unauthenticated Arbitrary File Upload via File Upload Field Extension Bypass",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-118130",
-            "date": "19/12/2026",
+            "titre": "CVE-2026-155990 - Linksys MR6350 JNAP btsmartconnect BTRequestGetSmartConnectStatus os command injection",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-155990",
+            "date": "20/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-152498 - WordPress PublishPress Revisions plugin < 4.4.2 - SQL Injection vulnerability",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-152498",
-            "date": "19/12/2026",
+            "titre": "CVE-2026-152395 - WordPress Magazine Blocks plugin < 1.8.13 - Cross Site Request Forgery (CSRF) vulnerability",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-152395",
+            "date": "20/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-155716 - HPE Integrated Lights-Out Firmware Update Manager Memory Corruption Vulnerability",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-155716",
-            "date": "19/12/2026",
+            "titre": "CVE-2026-152427 - WordPress Best Payments Plugin for WP plugin < 4.6.30 - Cross Site Request Forgery (CSRF) vulnerability",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-152427",
+            "date": "20/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-155715 - HPE Integrated Lights-Out Privilege Escalation Vulnerability",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-155715",
-            "date": "19/12/2026",
+            "titre": "CVE-2026-155989 - Linksys MR6350 sct_server os command injection",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-155989",
+            "date": "20/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-155714 - HPE Integrated Lights-Out SSH Access Control Privilege Escalation",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-155714",
-            "date": "19/12/2026",
+            "titre": "CVE-2026-155988 - Linksys MR6350 offline-notifier.cron os command injection",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-155988",
+            "date": "20/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-152009 - Budibase: Authenticated RCE as root via unsandboxed require() of datasource plugin (incomplete fix of GHSA-gwr2-pgg3-p7xp)",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-152009",
-            "date": "19/12/2026",
+            "titre": "CVE-2026-150906 - WordPress Category Discount Woocommerce plugin < 5.20 - Cross Site Request Forgery (CSRF) vulnerability",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-150906",
+            "date": "20/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-155756 - R1Soft Server Backup Authentication Bypass Vulnerability",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-155756",
-            "date": "19/12/2026",
+            "titre": "CVE-2026-155984 - TRENDnet TEW-921DAP ssi missing authentication",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-155984",
+            "date": "20/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-155513 - Acronis Backup Plugin for cPanel & WHM Local Privilege Escalation",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-155513",
-            "date": "19/12/2026",
+            "titre": "CVE-2026-155983 - TRENDnet TEW-921DAP JSON Dispatcher get_func.lua cloud_user_list_add missing authentication",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-155983",
+            "date": "20/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-102575 - IBM Sterling B2B Integrator and IBM Sterling File Gateway are vulnerable to SQL injection",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-102575",
-            "date": "19/12/2026",
+            "titre": "CVE-2026-155981 - TRENDnet TEW-921DAP get_func.lua download_pic os command injection",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-155981",
+            "date": "20/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-155382 - Tapflow: Unauthenticated path traversal in the relay's static file handler exposes the JWT secret and database",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-155382",
-            "date": "18/12/2026",
+            "titre": "CVE-2026-155980 - TRENDnet TEW-921DAP ezmesh_connect.lua handle_request os command injection",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-155980",
+            "date": "20/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         }
     ],
     "Bleeping": [
+        {
+            "titre": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+            "lien": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+            "date": "19/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+            "lien": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+            "date": "19/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
         {
             "titre": "Quest Diagnostics breach exposes health data of 2.45 million patients",
             "lien": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
@@ -480,18 +492,6 @@
             "titre": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
             "lien": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
             "date": "18/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "1Password links November security breach to fake job interview",
-            "lien": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-            "date": "18/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Booking.com warns of third-party breach exposing ID verification data",
-            "lien": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-            "date": "17/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         }
     ],
@@ -683,10 +683,16 @@
     ],
     "next.ink": [
         {
+            "titre": "Flock : au pied l’IA !",
+            "lien": "https://next.ink/274925/flock-au-pied-lia/",
+            "date": "19/12/2026",
+            "image": "https://next.ink/wp-content/uploads/2026/12/Aupied-l-ia-title.webp"
+        },
+        {
             "titre": "Rachat de SFR : engagements signés, y compris avec les syndicats",
             "lien": "https://next.ink/274965/rachat-de-sfr-engagements-signes-y-compris-avec-les-syndicats/",
             "date": "19/12/2026",
-            "image": "https://next.ink/wp-content/uploads/2025/10/Sfr-dediee.webp"
+            "image": "https://next.ink/wp-content/uploads/2025/10/Sfr.webp"
         },
         {
             "titre": "Comparatif géant d’une centaine d’IA pour coder en local : les petits modèles jusqu’à 5B",
@@ -735,12 +741,6 @@
             "lien": "https://next.ink/270777/linux-mint-27-beta-nouvelles-applications-cinnamon-6-8-et-ubuntu-26-04/",
             "date": "18/12/2026",
             "image": "https://next.ink/wp-content/uploads/2024/07/Linuxmint.webp"
-        },
-        {
-            "titre": "☕️ Justice, logement, Dila… : des dizaines de domaines officiels sont « en maintenance »",
-            "lien": "https://next.ink/brief-article/justice-logement-dila-des-dizaines-de-domaines-officiels-sont-en-maintenance/",
-            "date": "18/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         }
     ]
 }
