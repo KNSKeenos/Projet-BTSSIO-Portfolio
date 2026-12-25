@@ -63,8 +63,20 @@
     ],
     "Journal du Hacker": [
         {
+            "titre": "Ma stack Plex fonctionne. J’ai donc testé Silo Media Server.",
+            "lien": "https://badraxas.com/test-silo-media-server/",
+            "date": "24/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
             "titre": "Human Coders News #792 · 10 news partagées par la communauté",
             "lien": "https://news.humancoders.com/newsletter/792",
+            "date": "24/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "Actualité Cybersécurité de la semaine du 21/12/2026",
+            "lien": "https://newsletter.erreur403.fr/p/erreur-403-107-le-portail-alphatango-des-utilisateurs-de-drones-et-connecteurs-bancaires-de-cegid-at",
             "date": "24/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
@@ -108,18 +120,6 @@
             "titre": "Veille 87 - 22 actus qu'il ne fallait pas rater cette semaine",
             "lien": "https://www.camilleroux.com/shopify-ruby-rust-ai-act-grad-veille-87/",
             "date": "18/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Entraînement des IA : peut-on interdire l'usage de ses œuvres ?",
-            "lien": "https://ostraca.fr/blog/affaire-laion-bgh-fouille-de-textes-entrainement-ia-2026/",
-            "date": "17/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Human Coders News #791 - 25 news partagées par la communauté",
-            "lien": "https://news.humancoders.com/newsletter/791",
-            "date": "17/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         }
     ],
@@ -193,12 +193,6 @@
             "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=400"
         },
         {
-            "titre": "[MàJ] Multiples vulnérabilités dans Fortinet FortiManager (23 octobre 2024)",
-            "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-014/",
-            "date": "23/10/2024",
-            "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=400"
-        },
-        {
             "titre": "[MàJ] Vulnérabilité dans les produits Ivanti (09 janvier 2025)",
             "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-001/",
             "date": "09/01/2025",
@@ -245,68 +239,74 @@
             "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-008/",
             "date": "05/06/2025",
             "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=400"
+        },
+        {
+            "titre": "Multiples vulnérabilités dans Citrix NetScaler ADC et NetScaler Gateway (01 juillet 2025)",
+            "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-009/",
+            "date": "01/07/2025",
+            "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=400"
         }
     ],
     "ZDNET": [
         {
-            "titre": "Agents IA sur Windows, vérifiez si vos extensions skills.sh sont compromises",
-            "lien": "https://www.zdnet.fr/actualites/agents-ia-sur-windows-verifiez-si-vos-extensions-skills-sh-sont-compromises-510929.htm#xtor=RSS-1",
-            "date": "24/12/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/03/agents-ia-et-la-peur-de-perdre-les-jobs.jpg"
+            "titre": "Home cinéma : la gamme 2027 de Samsung ressemble beaucoup à ce que fait Sonos !",
+            "lien": "https://www.zdnet.fr/actualites/home-cinema-la-gamme-2027-de-samsung-ressemble-beaucoup-a-ce-que-fait-sonos-510966.htm#xtor=RSS-1",
+            "date": "25/12/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/home-cinema-samsung-hw-q1000j-pre-ces-2027.webp"
         },
         {
-            "titre": "Sous le flot des affaires, comment Nvidia prépare l'après-Jensen Huang",
-            "lien": "https://www.zdnet.fr/actualites/sous-le-flot-des-affaires-comment-nvidia-prepare-lapres-jensen-huang-510927.htm#xtor=RSS-1",
-            "date": "24/12/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2024/06/nvidia-2024-huang-computex-keynote.webp"
+            "titre": "Pas de licence Microsoft Word sur le nouvel ordinateur de Noël ? Découvrez WordCraft, son clone gratuit et open source",
+            "lien": "https://www.zdnet.fr/pratique/pas-de-licence-microsoft-word-sur-le-nouvel-ordinateur-de-noel-decouvrez-wordcraft-son-clone-gratuit-et-open-source-509648.htm#xtor=RSS-1",
+            "date": "25/12/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/gemini_generated_image_cwfhcocwfhcocwfh1.jpeg"
         },
         {
-            "titre": "Ces piratages de 2026 dont on se souviendra",
-            "lien": "https://www.zdnet.fr/actualites/ces-piratages-de-2026-dont-on-se-souviendra-510873.htm#xtor=RSS-1",
-            "date": "24/12/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2025/06/muha-ajjan-sl2brr1cuvm-unsplash-scaled.jpg"
+            "titre": "IONOS : hébergez votre site WordPress dès 1,20 €/mois avec les mises à jour automatiques",
+            "lien": "https://www.zdnet.fr/publicite/ionos-hebergez-votre-site-wordpress-des-120-e-mois-avec-les-mises-a-jour-automatiques-510899.htm#xtor=RSS-1",
+            "date": "25/12/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/18968.jpg"
         },
         {
-            "titre": "SecNumCloud et C5 sont un « pis-aller » qui fragmente l’Europe, dit le Cigref",
-            "lien": "https://www.zdnet.fr/actualites/appel-de-paris-secnumcloud-et-c5-sont-un-pis-aller-qui-fragmente-leurope-dit-le-cigref-510920.htm#xtor=RSS-1",
-            "date": "24/12/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2025/12/ia-3-outils-2025.webp"
-        },
-        {
-            "titre": "Un nouveau projet pour 2027 ? Hostinger réduit le prix de son pack Scale de 69 %",
-            "lien": "https://www.zdnet.fr/publicite/un-nouveau-projet-pour-2027-hostinger-reduit-le-prix-de-son-pack-scale-de-69-510879.htm#xtor=RSS-1",
-            "date": "24/12/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/10/2149406785.jpg"
-        },
-        {
-            "titre": "ZDNET Morning 24/12/2026 : Une échéance importante pour Copilot au 31 décembre, AWS intègre les offres SecNumCloud d'Outscale, GPT 6.3 Astra vs. votre déchiqueteur de documents,....",
-            "lien": "https://www.zdnet.fr/actualites/zdnet-morning-24-12-2026-une-echeance-importante-pour-copilot-au-31-decembre-aws-integre-les-offres-secnumcloud-doutscale-gpt-6-3-astra-vs-votre-dechiqueteur-de-documents-510916.htm#xtor=RSS-1",
-            "date": "24/12/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2024/10/zdnet_1280.jpg"
-        },
-        {
-            "titre": "ZD Tech : Avec OpenAI GPT 6.3 Astra, vos documents déchiquetés ne sont plus en sécurité",
-            "lien": "https://www.zdnet.fr/actualites/zd-tech-avec-openai-gpt-6-3-astra-vos-documents-dechiquetes-ne-sont-plus-en-securite-510791.htm#xtor=RSS-1",
-            "date": "24/12/2026",
+            "titre": "ZD Tech : Vos guirlandes de Noël connectées Govee peuvent-elles exposer votre entreprise ?",
+            "lien": "https://www.zdnet.fr/actualites/zd-tech-vos-guirlandes-de-noel-connectees-govee-peuvent-elles-exposer-votre-entreprise-510792.htm#xtor=RSS-1",
+            "date": "25/12/2026",
             "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2024/09/zdnet-podcast-bo.jpg"
         },
         {
-            "titre": "Photos du réveillon et vidéos des enfants sur grand écran : 3 méthodes pour afficher votre smartphone Android sur la TV familiale",
-            "lien": "https://www.zdnet.fr/pratique/photos-du-reveillon-et-videos-des-enfants-sur-grand-ecran-3-methodes-pour-afficher-votre-smartphone-android-sur-la-tv-familiale-509653.htm#xtor=RSS-1",
-            "date": "23/12/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/gemini_generated_image_cwfhcocwfhcocwfh6.jpeg"
+            "titre": "TV Samsung dans le salon familial : 6 réglages express pour sublimer vos films de Noël",
+            "lien": "https://www.zdnet.fr/pratique/tv-samsung-dans-le-salon-familial-6-reglages-express-pour-sublimer-vos-films-de-noel-509668.htm#xtor=RSS-1",
+            "date": "24/12/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/gemini_generated_image_cwfhcocwfhcocwfh14.jpeg"
         },
         {
-            "titre": "Appel de Paris sur l'IA et le cloud : le Cigref pose six conditions pour acheter européen",
-            "lien": "https://www.zdnet.fr/actualites/appel-de-paris-sur-lia-et-le-cloud-le-cigref-pose-six-conditions-pour-acheter-europeen-510862.htm#xtor=RSS-1",
-            "date": "23/12/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/03/nettoyer-empreinte-numerique.jpg"
+            "titre": "Samsung Galaxy : ce que révèle le code de l'app ChatGPT sur l'arrivée d'un mot d'activation « Hey ChatGPT »",
+            "lien": "https://www.zdnet.fr/actualites/samsung-galaxy-ce-que-revele-le-code-de-lapp-chatgpt-sur-larrivee-dun-mot-dactivation-hey-chatgpt-510953.htm#xtor=RSS-1",
+            "date": "24/12/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/hey-chatgpt-mode-activation-probable-sur-samsung-galaxy.webp"
         },
         {
-            "titre": "IA souveraine : Cohere absorbe Aleph Alpha mais reste flou sur le maintien des modèles allemands et SecNumCloud",
-            "lien": "https://www.zdnet.fr/actualites/ia-souveraine-cohere-absorbe-aleph-alpha-pour-defier-les-geants-americains-en-europe-510846.htm#xtor=RSS-1",
-            "date": "23/12/2026",
-            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/03/ia.jpg"
+            "titre": "Mistral Discovery, l'offensive scientifique de Mistral AI qui pose question",
+            "lien": "https://www.zdnet.fr/actualites/mistral-discovery-loffensive-scientifique-de-mistral-ai-qui-pose-question-510944.htm#xtor=RSS-1",
+            "date": "24/12/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2024/03/womansytdentgettyimages-1516277094-1-1.jpg"
+        },
+        {
+            "titre": "Les avatars IA pourraient permettre aux managers surmenés de souffler un peu… mais à quel prix ?",
+            "lien": "https://www.zdnet.fr/actualites/les-avatars-ia-pourraient-permettre-aux-managers-surmenes-de-souffler-un-peu-mais-a-quel-prix-510949.htm#xtor=RSS-1",
+            "date": "24/12/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/imagination-release-businessman-finds-the-light-at-the-end-of-the-tunnel-stock-illustration-scaled.webp"
+        },
+        {
+            "titre": "Norton VPN Standard : 24,99 € la première année pour préparer ses déplacements de Noël",
+            "lien": "https://www.zdnet.fr/publicite/norton-vpn-standard-2499-e-la-premiere-annee-pour-preparer-ses-deplacements-de-noel-510881.htm#xtor=RSS-1",
+            "date": "24/12/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/120318-1.jpg"
+        },
+        {
+            "titre": "PC bloqué sous Windows 10 chez vos parents ? SDesk, la distro Linux ultra-légère qui va le sauver pendant les fêtes",
+            "lien": "https://www.zdnet.fr/pratique/pc-bloque-sous-windows-10-chez-vos-parents-sdesk-la-distro-linux-ultra-legere-qui-va-le-sauver-pendant-les-fetes-509659.htm#xtor=RSS-1",
+            "date": "24/12/2026",
+            "image": "https://www.zdnet.fr/wp-content/uploads/zdnet/2026/12/gemini_generated_image_cwfhcocwfhcocwfh9.jpeg"
         }
     ],
     "Blog Officiel Zabbix": [
@@ -373,67 +373,85 @@
     ],
     "CVE Feed": [
         {
-            "titre": "CVE-2026-159278 - Lookyloo PlaywrightCapture Local File Access Bypass via Popup Window Route Scope",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-159278",
-            "date": "24/12/2026",
+            "titre": "CVE-2026-94234 - EMMA APP Identity Authentication Bypass Vulnerability",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-94234",
+            "date": "25/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-149298 - Foxit Admin Console Phee Message Bus Missing Authentication Cross-Tenant Authorization Vulnerability",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-149298",
-            "date": "24/12/2026",
+            "titre": "CVE-2026-159545 - D-Link DIR-X3000Z BusyBox backup urldecode algorithmic complexity",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-159545",
+            "date": "25/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-159263 - SSRF in LacusCore/Lacus via User-Provided Proxy Bypasses Private-IP Capture Restriction",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-159263",
-            "date": "24/12/2026",
+            "titre": "CVE-2026-159543 - D-Link DIR-1260 anweb recursion",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-159543",
+            "date": "25/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-159262 - Lookyloo lookyloo-models ProxySettings bypass field enables Server-Side Request Forgery to internal services",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-159262",
-            "date": "24/12/2026",
+            "titre": "CVE-2026-159364 - OpenAirInterface oai-cn5g-amf N1N2MessageCollectionDocumentApiImpl.cpp n1_n2_message_transfer uncaught exception",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-159364",
+            "date": "25/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-107876 - NextGen Healthcare Mirth Connect Administrator Launcher: JVM option injection on macOS via the JNLP title element",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-107876",
-            "date": "24/12/2026",
+            "titre": "CVE-2026-159363 - OpenAirInterface oai-cn5g-amf AMF SBI N1N2MessageCollectionDocumentApiImpl.cpp n1_n2_message_transfer uncaught exception",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-159363",
+            "date": "25/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-154842 - Simple Scanner Utility Path Traversal Vulnerability",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-154842",
-            "date": "24/12/2026",
+            "titre": "CVE-2026-158623 - DOM-Based Cross-Site Scripting in UX4G Search, Dropdown and Combobox Components",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-158623",
+            "date": "25/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-159231 - Osmocom libosmo-sigtran Stack-Based Buffer Overflow",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-159231",
-            "date": "24/12/2026",
+            "titre": "CVE-2026-158622 - Cross-Site Scripting in UX4G Popover Components",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-158622",
+            "date": "25/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-159219 - dtSearch Engine Arbitrary Code Execution Vulnerability",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-159219",
-            "date": "24/12/2026",
+            "titre": "CVE-2026-158621 - DOM-Based Cross-Site Scripting in UX4G Context Alert Component",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-158621",
+            "date": "25/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-159194 - Forgejo Workflow Execution Vulnerability",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-159194",
-            "date": "24/12/2026",
+            "titre": "CVE-2026-158620 - DOM-Based Cross-Site Scripting in UX4G Select Component",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-158620",
+            "date": "25/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         },
         {
-            "titre": "CVE-2026-154786 - Open WebUI: Previewed pages can reach the terminal server API via parent segments in the browser preview path",
-            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-154786",
-            "date": "24/12/2026",
+            "titre": "CVE-2026-143802 - Vestel Smart Life API: Authorization Bypass Through User-Writable Cognito Attribute (custom:record_id)",
+            "lien": "https://cvefeed.io/vuln/detail/CVE-2026-143802",
+            "date": "25/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         }
     ],
     "Bleeping": [
+        {
+            "titre": "Singapore healthcare data breach impacts 1.1 million people",
+            "lien": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+            "date": "24/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+            "lien": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+            "date": "24/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+            "lien": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+            "date": "24/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
         {
             "titre": "Microsoft shares mitigations for unpatched Windows SMB flaw",
             "lien": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
@@ -475,27 +493,21 @@
             "lien": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
             "date": "23/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Game marketplace itch.io discloses data breach affecting early users",
-            "lien": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-            "date": "23/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Financial services giant Voya discloses data breach affecting advisors",
-            "lien": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-            "date": "23/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-            "lien": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-            "date": "23/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         }
     ],
     "LeMagIT": [
+        {
+            "titre": "DataEnclave : VAST Data met l’informatique confidentielle au service des fournisseurs de LLM",
+            "lien": "https://www.lemagit.fr/actualites/366656118/DataEnclave-VAST-met-linformatique-confidentielle-au-service-des-fournisseurs-de-LLM",
+            "date": "24/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
+        {
+            "titre": "IA responsable : l'agence Lucie certifiera les projets vertueux dès 2027",
+            "lien": "https://www.lemagit.fr/actualites/366656196/IA-responsable-lagence-Lucie-certifiera-les-projets-dIA-vertueux-des-2027",
+            "date": "24/12/2026",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
+        },
         {
             "titre": "2027 : la SaaSpocalypse s’éloigne pour les éditeurs",
             "lien": "https://www.lemagit.fr/actualites/366656010/2027-la-SaaSpocalypse-seloigne-pour-les-editeurs-francais",
@@ -542,18 +554,6 @@
             "titre": "Contrôle de l’IA : les USA adoptent une loi à la sévérité inédite",
             "lien": "https://www.lemagit.fr/actualites/366656193/Controle-de-lIA-les-USA-adoptent-une-loi-a-la-severite-inedite",
             "date": "22/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Claude Opus 5.6 et Sonnet 5.6 : Anthropic maîtrise un peu mieux la génération de tokens",
-            "lien": "https://www.lemagit.fr/actualites/366656154/Claude-Opus-56-et-Sonnet-56-Anthropic-maitrise-un-peu-mieux-la-generation-de-tokens",
-            "date": "22/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Le jeudi où la Pologne a frôlé la panne sèche",
-            "lien": "https://www.lemagit.fr/actualites/366656023/Le-jeudi-ou-la-Pologne-a-frole-la-panne-seche",
-            "date": "21/12/2026",
             "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
         }
     ],
@@ -683,6 +683,30 @@
     ],
     "next.ink": [
         {
+            "titre": "Next vous souhaite un joyeux réveillon de Noël !",
+            "lien": "https://next.ink/275626/next-vous-souhaite-un-joyeux-reveillon-de-noel/",
+            "date": "24/12/2026",
+            "image": "https://next.ink/wp-content/uploads/2025/12/Noel.webp"
+        },
+        {
+            "titre": "Cyberattaques : au Canada comme en Europe, les autorités conseillent de garder du cash",
+            "lien": "https://next.ink/275647/cyberattaques-au-canada-comme-en-europe-les-autorites-conseillent-de-garder-du-liquide/",
+            "date": "24/12/2026",
+            "image": "https://next.ink/wp-content/uploads/2026/12/euros.jpg"
+        },
+        {
+            "titre": "La quantification à l’épreuve : on a testé 12 versions de Qwen4-35B-A3B, de BF16 à Q1",
+            "lien": "https://next.ink/275542/la-quantification-a-lepreuve-on-a-teste-12-versions-de-qwen4-35b-a3b-de-bf16-a-q1/",
+            "date": "24/12/2026",
+            "image": "https://next.ink/wp-content/uploads/2023/11/Dicodemat3.jpg"
+        },
+        {
+            "titre": "Pays-Bas : la justice interdit à Meta de vendre ses lunettes connectées",
+            "lien": "https://next.ink/275629/pays-bas-la-justice-interdit-a-meta-de-vendre-ses-lunettes-connectees/",
+            "date": "24/12/2026",
+            "image": "https://next.ink/wp-content/uploads/2026/08/Lunettes-meta-2.webp"
+        },
+        {
             "titre": "Mistral AI lance Discovery, un laboratoire de recherche scientifique inspiré des Bell Labs",
             "lien": "https://next.ink/275393/mistral-ai-lance-discovery-un-laboratoire-de-recherche-scientifique-inspire-des-bell-labs/",
             "date": "24/12/2026",
@@ -717,30 +741,6 @@
             "lien": "https://next.ink/275453/les-vrais-experts-de-grammarly-obtiennent-reparation-pour-leurs-doubles-ia/",
             "date": "23/12/2026",
             "image": "https://next.ink/wp-content/uploads/2026/03/Doppelganger-ia.webp"
-        },
-        {
-            "titre": "Le Portugal passe en « mode alerte » face aux cyberattaques et pointe l’IA du doigt",
-            "lien": "https://next.ink/275365/le-portugal-passe-en-mode-alerte-face-aux-cyberattaques-et-pointe-lia-du-doigt/",
-            "date": "23/12/2026",
-            "image": "https://next.ink/wp-content/uploads/2026/12/Passoire.webp"
-        },
-        {
-            "titre": "☕️ Le rachat de Hugging Face sera examiné par Bruxelles à la demande de NVIDIA",
-            "lien": "https://next.ink/brief-article/le-rachat-de-hugging-face-sera-examine-par-bruxelles-a-la-demande-de-nvidia/",
-            "date": "23/12/2026",
-            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400"
-        },
-        {
-            "titre": "Mistral 5 Nano pour coder : notre comparatif maison face à Opus 5.5 et GPT-6.1 Terra",
-            "lien": "https://next.ink/275296/mistral-5-nano-pour-coder-notre-comparatif-maison-face-a-opus-5-5-et-gpt-6-1-terra/",
-            "date": "23/12/2026",
-            "image": "https://next.ink/wp-content/uploads/2026/02/Mistral-cnrs1.webp"
-        },
-        {
-            "titre": "L’Allemagne adopte la conservation des adresses IP pendant trois mois",
-            "lien": "https://next.ink/274855/lallemagne-adopte-la-conservation-des-adresses-ip-pendant-trois-mois/",
-            "date": "23/12/2026",
-            "image": "https://next.ink/wp-content/uploads/2026/11/Identification-donnees1.webp"
         }
     ]
 }
